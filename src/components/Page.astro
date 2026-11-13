@@ -32,9 +32,9 @@ const { id, mark, indent = true } = Astro.props;
         --visible: 0;
 
         animation:
-          visible steps(1) both,
-          invisible steps(1) both;
-        animation-timeline: view();
+          1ms steps(1) both visible,
+          1ms steps(1) both invisible;
+        animation-timeline: view(), view();
         animation-range:
           entry 40% entry 40%,
           exit 30% exit 30%;

@@ -2,6 +2,7 @@ allowBuilds:
   '@percy/core': true
   esbuild: true
   lefthook: true
+  protobufjs: true
   sharp: true
 # Security settings
 # https://pnpm.io/blog/2025/12/05/newsroom-npm-supply-chain-security
